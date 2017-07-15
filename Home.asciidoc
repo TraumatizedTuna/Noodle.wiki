@@ -1,4 +1,4 @@
 Welcome to the Noodle wiki!
-Noodle is a hobby project that I'm currently working on. Don't expect it to be useful yet.
+http://fxtend.herokuapp.com/Nodes/index.html[Noodle] is a hobby project that I'm currently working on. Don't expect it to be useful yet.
 
 The aim of the Noodle project is to create an html based node editor without a specific purpose. That way, Noodle will provide a powerful node editor for any purpose you can imagine. With all the essentials (stuff that should be there whatever you are using Noodle for) built in, Noodle will be expanded with new nodes that you and I will make for more specific uses.
