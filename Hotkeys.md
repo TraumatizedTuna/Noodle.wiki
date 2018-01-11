@@ -1,5 +1,4 @@
-The hotkeys in Noodle are so far heavily inspired by [Blender](https://www.blender.org/), so if you are used to Blender's node editor, you will be quite comfortable in Noodle.
-Anyway, for all non Blender nerds, here is a list:
+The hotkeys in Noodle are so far heavily inspired by [Blender](https://www.blender.org/), so if you're used to Blender's node editor, you'll be quite comfortable in Noodle. Anyway, for all non Blender nerds, here's a list:
 
 * Add node:                shift + A
 * Remove selected nodes:   X or delete
