@@ -4,3 +4,4 @@ The hotkeys in Noodle are so far heavily inspired by [Blender](https://www.blend
 * Remove selected nodes:   X or delete
 * Cut wire:                ctrl + lmb drag over wire
 * Select multiple nodes:   shift  - note that the last selected node is active
+* [Custom context menu:](https://github.com/Effektgubben/Noodle/wiki/Debugging-Tools)   shift + right click
