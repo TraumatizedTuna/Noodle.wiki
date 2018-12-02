@@ -5,3 +5,6 @@ This menu will tell you the HTML id and class of the element that is clicked and
 
 ## "Run JS" Button
 You know, this little guy at the top left corner. Just... don't click it. There's really no point. Nothing interesting will happen. Maybe something weird. I don't care. I sometimes use it for debugging purposes but I'm too lazy to hide it just to make things look clean.
+
+## Textbox above "Run JS" Button
+Honestly, I don't remember why I created it. Like, I have no idea. Guess I should remove it.
